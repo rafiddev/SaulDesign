@@ -1,0 +1,350 @@
+@import url('https://fonts.googleapis.com/css2?family=Anek+Bangla:wght@100..800&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Winky+Rough:ital,wght@0,300..900;1,300..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+.container {
+    max-width: 1248px;
+    margin: 0 auto;
+}
+
+body {
+    background-color: #222831;
+}
+
+/* header start */
+header {
+    padding: 48px 0;
+    border: 1px solid rgba(238, 238, 238, 0.1);
+}
+
+header nav .nav-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header nav .nav-wrapper ul li {
+    display: inline-block;
+    margin-left: 48px;
+
+}
+
+header nav .nav-wrapper ul li a {
+    color: #EEEEEE;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 400;
+}
+/* header end  */
+
+/* banner start */
+#banner {
+    padding-top: 172px;
+    padding-bottom: 73px;
+}
+
+#banner .banner_wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+}
+
+#banner .text_area {
+    display: flex;
+    align-items: center;
+    margin-top: 39px;
+    gap: 20px;
+}
+
+#banner .text_area img {
+    margin-top: 20px;
+}
+
+#banner .text_area h1 {
+    color: #EEEEEE;
+    font-size: 96px;
+    font-weight: 700;
+    line-height: 104px;
+    margin-bottom: 48px;
+}
+
+#banner .text_area h1 span {
+    color: #00ADB5;
+}
+
+/* banner_button start */
+#banner .text_area button {
+    background-color: #00ADB5;
+    color: #EEEEEE;
+    border: none;
+    padding: 10px 32px;
+    border-radius: 24px;
+    text-shadow: 0px 4px 4px rgba(0, 0, 0, .50);
+    font-weight: 700;
+}
+
+#banner .text_area .downloadcv {
+    background-color: rgba(57, 62, 70, .75);
+    margin-left: 24px;
+
+}
+
+#banner .text_area .downloadcv i {
+    background: transparent;
+    margin-left: 10px;
+}
+
+/* banner button end */
+/* banner end */
+
+/* about section start */
+#about .about_wrapper {
+    display: flex;
+    justify-content: space-between;
+}
+
+.title {
+    font-size: 64px;
+    font-weight: 700;
+    color: #EEEEEE;
+}
+
+.title span {
+    color: #00ADB5;
+}
+
+#about .text_area p {
+    color: rgba(238, 238, 238, .75);
+    font-size: 18px;
+    font-weight: 400;
+    max-width: 389px;
+}
+
+#about .text_area p button {
+    color: #EEEEEE;
+    background: transparent;
+    border: none;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+#about .aboutshape1 {
+    margin-bottom: 74px;
+}
+
+#about {
+    padding-top: 135px;
+    padding-bottom: 69px;
+    border-bottom: 1px solid rgba(238, 238, 238, 0.1);
+    margin-bottom: 132px;
+
+}
+
+#about .text_area .aboutshape3 {
+    margin-top: 65px;
+    margin-left: 161px;
+}
+
+/* about section end */
+
+/* works section start */
+#works .navtabs button {
+    background-color: rgba(57, 62, 70, .5);
+    border: none;
+    border-radius: 24px;
+    color: #EEEEEE;
+    font-size: 18px;
+    font-weight: 700;
+    padding: 10px 32px;
+    margin-right: 16px;
+    margin-top: 16px;
+
+}
+
+#works .navtabs button:focus {
+    background-color: #00ADB5;
+}
+
+#works .navtabs .active {
+    background-color: #00ADB5;
+}
+
+#works .workswrapper {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 48px;
+
+}
+
+#works {
+    background: url(../Images/worksbg.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    padding: 268px;
+}
+
+/* works section end */
+
+/* contact section start */
+
+#contact .contact_title {
+    max-width: 600px;
+    margin-top: 258px;
+    margin-left: 96px;
+}
+#contact .contactshape1{
+    margin-top: 60px;
+    margin-right: 467px;
+    padding-bottom: 82px
+}
+
+
+
+#contact .contact_wrapper {
+    display: flex;
+}
+
+#contact .contactright form label {
+    font-size: 18px;
+    color: #EEEEEE;
+    font-weight: 700;
+    display: inline-block;
+    margin-bottom: 10px;
+
+}
+
+#contact .contactright form input {
+    width: 288px;
+    padding: 16px 0px 16px 24px;
+    background-color: rgba(57, 62, 70, .5);
+    border: none;
+    border-radius: 16px;
+}
+
+#contact .contactright form textarea {
+    width: 600px;
+    height: 280px;
+    background-color: rgba(57, 62, 70, .5);
+    border: none;
+    border-radius: 16px;
+    padding: 16px 0px 16px 24px;
+
+}
+
+#contact .contactright form textarea ::placeholder {
+    font-size: 18px;
+    color: rgba(238, 238, 238, .5);
+    font-weight: 700;
+}
+
+#contact .contactright form input ::placeholder {
+    font-size: 18px;
+    color: rgba(238, 238, 238, .5);
+    font-weight: 700;
+}
+
+#contact .contactright form .send-btn {
+    display: inline-flex;
+    align-items: center;
+    background-color: #00ADB5;
+    margin-top: 24px;
+    gap: 12px;
+    padding: 10px 32px;
+    border: none;
+    border-radius: 24px;
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: 700;
+    cursor: pointer;
+    text-shadow: 0px 4px 4px rgba(0, 0, 0, .50);
+    
+}
+
+.send-btn i {
+    font-size: 18px;
+    }
+#contact{
+    border-bottom: 1px solid rgba(238, 238, 238, 0.1);
+
+}
+/* contact section start */
+
+/* footer section start  */
+.footer {
+    background-color: #222831;
+    color: #EEEEEE;
+    padding-top: 100px;
+    
+}
+
+.footer-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 38px;
+}
+
+
+.footer-nav {
+    display: flex;
+    gap: 48px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.footer-nav a {
+    color:  #EEEEEE;
+    text-decoration: none;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Social Icons */
+.social-icons {
+    display: flex;
+    gap: 24px;
+}
+
+.social-icons a {
+    width: 48px;
+    height: 48px;
+    background-color: #393E46; 
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color:  rgba(238, 238, 238, .75);
+    font-size: 18px;
+    text-decoration: none;
+    
+}
+
+/* Bottom Text */
+.footer-bottom {
+    /* padding: 48px 96px 48px 96px; */
+    font-size: 18px;
+    color: rgba(170, 179, 189, .75);
+    display: flex;
+    justify-content: end;
+    margin-top: 44px;
+    margin-left: 107px;
+   
+}
+
+.footer-bottom a {
+    color: #aab3bd;
+    text-decoration: none;
+}
+
+.footer-bottom a:hover {
+    text-decoration: underline;
+}
+/* footer section end  */
